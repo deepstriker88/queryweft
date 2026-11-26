@@ -1,0 +1,35 @@
+{
+  "name": "queryweft",
+  "version": "0.1.0",
+  "description": "Review query array serialization before migrating Swagger 2.0 JSON to OpenAPI 3.0.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "queryweft": "./cli.mjs"
+  },
+  "files": [
+    "cli.mjs",
+    "review.mjs",
+    "compare.mjs",
+    "SECURITY.md",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "funding": {
+    "type": "individual",
+    "url": "https://buymeacoffee.com/eztoolgo"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepstriker88/queryweft.git"
+  },
+  "bugs": {
+    "url": "https://github.com/deepstriker88/queryweft/issues"
+  },
+  "homepage": "https://github.com/deepstriker88/queryweft#readme"
+}
